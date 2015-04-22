@@ -12,9 +12,9 @@ Principalmente necesitamos 2 cosas:
 
 ![alt text](https://rawgit.com/NevadaStreets/syllabus/master/Images/Conf1.png)
 
-* Luego a Installed JRes, en esta parte haremos una serie de pasos:
+* Luego a **Installed JRes**, en esta parte haremos una serie de pasos:
 
-* Si no lo tenemos *jre1.8* en la lista de **JREs**, entonces debemos oprimir **Add...**, seleccionar **Standard VM** y elegimos el Directorio de instalación de tu **JDK 8**.
+* Si no lo tenemos **jre1.8** en la lista de **JREs**, entonces debemos oprimir **Add...**, seleccionar **Standard VM** y elegimos el Directorio de instalación de tu **JDK 8**.
 
 * Eliminamos los otros **JREs** o **JDKs** de forma en que **JDK 8** sea la opción por defecto.
 
