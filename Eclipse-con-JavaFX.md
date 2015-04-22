@@ -1,6 +1,6 @@
-Se requiere una versión de **Eclipse 4.3** o superior. Para esta etapa puede que estés en alguno de estos dos casos
+Se requiere una versión de **Eclipse 4.3** o superior. Para esta etapa puede que estés en alguno de estos dos casos.
 
-## Caso 1: Sin Eclipse instalado.
+## Caso 1: Sin Eclipse instalado
 
 Si no tienes **Eclipse** o tienes una versión antigua de él, te recomendamos descargar la versión que viene preconfigurada para **JavaFX** en este [link.](http://efxclipse.bestsolution.at/install.html#all-in-one)
 
